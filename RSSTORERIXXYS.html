@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RS STORE RIXXYS | Servis HP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--biru:#1736a8;--tinta:#0e1a45;--kuning:#ffc61a;--kertas:#fff;--dasar:#1736a8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--dasar);color:#fff;font:400 16px/1.55 Figtree,system-ui,sans-serif}
+.wadah{max-width:720px;margin:auto;padding:20px 18px 48px}
+.nama{font:800 1.05rem 'Bricolage Grotesque',sans-serif;padding-bottom:16px}
+.banner{
+  border-radius:6px;
+  overflow:visible;
+  width:100%;
+}
+.banner img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+}
+h1{font:800 clamp(2rem,8vw,3.2rem)/1.05 'Bricolage Grotesque',sans-serif;margin:32px 0 10px}
+.intro{max-width:46ch;color:#dbe2ff}
+.nota{background:var(--kertas);color:var(--tinta);margin-top:30px;padding:24px 20px 30px;position:relative}
+.nota::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(-45deg,transparent 7px,var(--kertas) 0) 0 0/14px 10px,linear-gradient(45deg,transparent 7px,var(--kertas) 0) 0 0/14px 10px}
+h2{font:800 1.5rem 'Bricolage Grotesque',sans-serif;margin-bottom:6px}
+.item{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:15px 0;border-bottom:2px dashed #c9d0ea}
+.item:last-child{border:0;padding-bottom:0}
+.item span{font-weight:600}
+.item strong{font:600 1.1rem 'Bricolage Grotesque',sans-serif;white-space:nowrap}
+button{font:600 .95rem Figtree,sans-serif;background:var(--biru);color:#fff;border:0;border-radius:5px;padding:10px 18px;cursor:pointer}
+button:hover{background:var(--tinta)}
+button:focus-visible{outline:3px solid var(--kuning);outline-offset:2px}
+.cara{margin-top:44px;padding-left:20px}
+.cara li{padding:5px 0 5px 6px}
+dialog{margin:auto;width:min(90vw,380px);border:0;border-top:8px solid var(--kuning);border-radius:8px;padding:24px;color:var(--tinta)}
+dialog::backdrop{background:rgba(7,13,40,.75)}
+dialog small{display:block;color:#56608a;margin-bottom:10px;font-size:.9rem}
+dialog p{font:600 1.2rem/1.4 'Bricolage Grotesque',sans-serif;margin-bottom:20px}
+footer{margin-top:40px;font-size:.9rem;color:#b9c4f5}
+@media(max-width:430px){.item{grid-template-columns:1fr auto}.item span{grid-column:1/-1}.item{row-gap:8px}}
+.ulasan{margin-top:44px}
+.ulasan article{background:#fff;color:var(--tinta);border-radius:6px;padding:16px 18px;margin-top:12px}
+.bintang{color:#e5a800;letter-spacing:2px}
+.ulasan article{display:grid;grid-template-columns:48px 1fr;column-gap:14px;align-content:start}
+.ulasan article .profil{grid-row:1/4;width:48px;height:48px;border-radius:50%;background:var(--kuning);fill:var(--tinta)}
+</style>
+</head>
+<body>
+<div class="wadah">
+  <div class="nama">RS STORE RIXXYS</div>
+
+  <!-- GANTI BANNER: ubah alamat gambar di src pada baris <img> di bawah (ideal 16:9) -->
+  <div class="banner">
+    <img src="https://i.ibb.co.com/R4j1TPbd/file-000000002c9c92118600e1660c590da8.png" alt="Banner RS STORE RIXXYS">
+  </div>
+
+  <h1>HP bermasalah? Bawa ke sini.</h1>
+  <p class="intro">Ganti LCD, baterai, dan backdoor, sampai flash, UBL, dan root. Harganya tertulis jelas di bawah.</p>
+
+  <section class="nota">
+    <h2>Daftar harga</h2>
+    <div class="item"><span>Pasang LCD</span><strong>Rp20.000</strong><button>Beli</button></div>
+    <div class="item"><span>Ganti Baterai</span><strong>Rp15.000</strong><button>Beli</button></div>
+    <div class="item"><span>Ganti Backdoor</span><strong>Rp10.000</strong><button>Beli</button></div>
+    <div class="item"><span>Flash HP</span><strong>Rp40.000</strong><button>Beli</button></div>
+    <div class="item"><span>UBL HP</span><strong>Rp35.000</strong><button>Beli</button></div>
+    <div class="item"><span>Root HP</span><strong>Rp50.000</strong><button>Beli</button></div>
+  </section>
+
+  <section class="ulasan">
+    <h2>Penilaian Dari Orang Lain</h2>
+    <p></p>
+    <div id="daftar-ulasan"><p>Sudah pernah servis di sini? Kirim ulasanmu ke Instagram admin.</p></div>
+  </section>
+
+  <ol class="cara">
+    <li>Pilih layanan, lalu tekan Beli.</li>
+    <li>Hubungi Instagram admin.</li>
+    <li>Kirimkan HP atau barangnya ke admin.</li>
+  </ol>
+
+  <footer></footer>
+</div>
+
+<dialog id="pesan">
+  <small id="pilihan"></small>
+  <p>Silahkan Hubungi Instagram Admin RS STORE RIXXYS Dan Kirimkan Barangnya Ke Admin Ya</p>
+  <form method="dialog"><button>Oke, mengerti</button></form>
+</dialog>
+
+<script>
+// Ini contoh. Ganti semuanya dengan ulasan asli, lalu ubah judul dan keterangan simulasinya.
+// Format satu baris: {nama: "Nama pelanggan", bintang: 5, teks: "Isi ulasannya"},
+const ulasan = [
+  {nama: "Ar*****", bintang: 5, teks: "LCD sudah terpasang, layarnya normal lagi."},
+  {nama: "Mu*******", bintang: 5, teks: "Baterai diganti, HP tidak cepat mati lagi."},
+  {nama: "Din**", bintang: 5, teks: "Backdoor baru terpasang rapi."},
+  {nama: "Ren**", bintang: 5, teks: "Selesai di-flash, HP bisa dipakai lagi."},
+  {nama: "Ade**", bintang: 5, teks: "Adminnya menjelaskan prosesnya dengan jelas."},
+];
+if (ulasan.length) {
+  const wadahUlasan = document.getElementById('daftar-ulasan');
+  wadahUlasan.textContent = '';
+  ulasan.forEach(u => {
+    const kartu = document.createElement('article');
+    const nama = document.createElement('b');
+    const bintang = document.createElement('div');
+    const teks = document.createElement('p');
+    nama.textContent = u.nama;
+    bintang.className = 'bintang';
+    bintang.textContent = '★'.repeat(u.bintang) + '☆'.repeat(5 - u.bintang);
+    teks.textContent = u.teks;
+    kartu.innerHTML = '<svg class="profil" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="9"/><path d="M8 42c2-10 9-13 16-13s14 3 16 13z"/></svg>';
+    kartu.append(nama, bintang, teks);
+    wadahUlasan.append(kartu);
+  });
+}
+
+const pesan = document.getElementById('pesan');
+document.querySelectorAll('.item button').forEach(tombol => {
+  tombol.addEventListener('click', () => {
+    const baris = tombol.parentElement;
+    document.getElementById('pilihan').textContent =
+      'Pilihan: ' + baris.querySelector('span').textContent + ', ' + baris.querySelector('strong').textContent;
+    pesan.showModal();
+  });
+});
+</script>
+</body>
+</html>
